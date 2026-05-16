@@ -1,0 +1,10 @@
+{
+  "name": "AR Virtual Watch Try-On",
+  "description": "An augmented reality application that lets users try on virtual watches using MediaPipe hand tracking and Three.js.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
